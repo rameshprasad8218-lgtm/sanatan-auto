@@ -152,3 +152,10 @@ engine/shadow/lib/anime.umd.min.js (MIT) embedded by build_story_gods.py when st
 - Upload: YT token not retried by hand; upload.yml "success" only because nothing pending is due within 48 h. 66-71 need the Studio browser route; first deadline 4 Dec 19:00 IST.
 - Lessons: (1) own data stale 8 days (7,997 views, 7 subs): no retention conclusions until a fresh export; (2) Hanuman videos 878 and 379 views vs ~120 median, so ep 69 leads with Hanuman; compare it with 66-68 after 5 Dec; (3) 6 videos pending, 8+ days of schedule filled.
 - Engine: mkparts.py now has jam/gwl characters, kinds 'aarti' and 'grow'. Fresh container: render needs CHROME=/opt/pw-browsers/chromium-*/chrome-linux64/chrome; run1.sh calls system python3 for sfx.py, so pip install soundfile numpy there first (or run sfx.py with ~/sd/venv/bin/python); mkdir engine/shadow/out. mk_tts.py supports a "show" map (caption digits vs spoken words).
+
+## 29 Nov (07:23 IST run) — 72 Mandodari, 73 Mansa/Chandi Devi, 74 Nageshwar
+- Slots: 72 6 Dec 19:00, 73 7 Dec 07:00, 74 7 Dec 13:00 (pending). Next free slot: 7 Dec 19:00. Pending now: 66-74 (9 videos).
+- Upload: not retried. upload.yml run #162 "success" only because nothing pending is due within 48 h. 66 (4 Dec 19:00) enters the 48 h window on 2 Dec 19:00; schedule 66-74 by the Studio browser route before 4 Dec.
+- Lessons (20 Nov snapshot, nothing newer): (1) top 5 videos = 4,199 of 6,382 listed views (66%): a few strong topics carry the channel; (2) median video 58.5 views; (3) 205 likes and 0 comments across 32 listed videos: comment CTAs have not produced comments yet, so try either/or questions in pinned comments (used on 72).
+- Check before repeating Kumbh topics: Brahma Kund (#4) and Ganga aarti (#8) are done. Next ideas: Daksheshwar/Kankhal, Maya Devi, Kumbh ke niyam; Jyotirling #10 Rameshwaram; Ankahe Patra #10 Sumitra.
+- Festival slots to cover soon: Vivah Panchami and Gita Jayanti (December; verify dates on Drik before making).

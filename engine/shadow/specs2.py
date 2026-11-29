@@ -52,3 +52,30 @@ SPECS.update({
  dict(k='lingam',sky='night',land='ground',shake=1.0,fl=1.0,title='वहीं स्थापित!'),
  F('बाबा वैद्यनाथ','हर हर महादेव',k='lingam',land='temple')]),
 })
+
+SPECS.update({
+'ank9_mandodari':dict(hot=['रावण','मंदोदरी','श्रीराम','बैर','अहंकार','इंद्रियों','बदला','लंका'],h1='मंदोदरी ने रावण को',h2='क्या समझाया था?',h3='Ramayan ke Ankahe Patra #9',scenes=[
+ dict(k='two',who=['man','ravm'],sky='ember',emo=[dict(tear=1,smile=0),dict(brow=0.3)]),
+ dict(k='face',who='man',sky='dawn',land='temple',title='महारानी मंदोदरी',ts=100),
+ dict(k='two',who=['man','ravm'],sky='dusk',title='रानी की सलाह',emo=[dict(smile=0.05),dict(brow=0.15)]),
+ dict(k='rav',sky='ember',shake=0.5,fl=0.5,title='अहंकार!',ts=130),
+ dict(k='fall',sky='night',shake=1.3,fl=1.3,title='रावण का अंत'),
+ dict(k='face',who='man',sky='purple',emo=dict(tear=1,smile=0,brow=0.0),title='मंदोदरी विलाप',ts=105,sub='वाल्मीकि रामायण',sy=480,ss=64),
+ F('जय श्रीराम','कमेंट में लिखें',land='river')]),
+'kum9_mansa':dict(hot=['मनसा','धागा','बिल्व','शिव','मन्नत','चंडी','नील','कुंभ'],h1='मनसा देवी में धागा',h2='क्यों बाँधते हैं?',h3='Kumbh Series #9',scenes=[
+ dict(k='tree',sky='dusk'),
+ dict(k='hill',sky='dawn',title='बिल्व पर्वत'),
+ dict(k='face',who='devi',sky='gold',rays=1100,y=1280,title='माँ मनसा देवी',ts=105),
+ dict(k='tree',sky='purple',count=1,title='मन्नत का धागा',ts=105),
+ dict(k='tree',sky='gold',fl=0.4,title='मन्नत पूरी!'),
+ dict(k='hill',sky='night',hc='#243a5a',title='माँ चंडी देवी',ts=105,sub='नील पर्वत',sy=1450),
+ F('जय माता दी','कमेंट में लिखें',land='ghat')]),
+'jyo9_nagesh':dict(hot=['महादेव','कारागार','सुप्रिय','दारुक','बंदी','शिव','नागेश्वर','राक्षसों'],h1='महादेव कारागार में',h2='क्यों प्रकट हुए?',h3='Jyotirling Yatra #9',scenes=[
+ dict(k='jail',sky='night',emo=dict(tear=1,smile=0)),
+ dict(k='face',who='sup',sky='dawn',land='temple',title='भक्त सुप्रिय'),
+ dict(k='two',who=['bhm','sup'],sky='ember',land='river',title='दारुक राक्षस',emo=[dict(brow=0.3),dict(wide=0.6,smile=0)]),
+ dict(k='jail',sky='night',ling=1,emo=dict(blink=1,smile=0.3),title='पूजा नहीं रुकी',ts=105),
+ dict(k='face',who='bhm',sky='ember',emo=dict(brow=0.35,wide=0.3),shake=0.4,title='मारने का आदेश',ts=105),
+ dict(k='trish',sky='purple',fl=0.5,shake=0.5,title='महादेव प्रकट!'),
+ F('नागेश्वर','हर हर महादेव',k='lingam',land='river')]),
+})
