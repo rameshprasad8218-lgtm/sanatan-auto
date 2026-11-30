@@ -159,3 +159,10 @@ engine/shadow/lib/anime.umd.min.js (MIT) embedded by build_story_gods.py when st
 - Lessons (20 Nov snapshot, nothing newer): (1) top 5 videos = 4,199 of 6,382 listed views (66%): a few strong topics carry the channel; (2) median video 58.5 views; (3) 205 likes and 0 comments across 32 listed videos: comment CTAs have not produced comments yet, so try either/or questions in pinned comments (used on 72).
 - Check before repeating Kumbh topics: Brahma Kund (#4) and Ganga aarti (#8) are done. Next ideas: Daksheshwar/Kankhal, Maya Devi, Kumbh ke niyam; Jyotirling #10 Rameshwaram; Ankahe Patra #10 Sumitra.
 - Festival slots to cover soon: Vivah Panchami and Gita Jayanti (December; verify dates on Drik before making).
+
+## 30 Nov (07:23 IST run) — 75 Sumitra, 76 Daksheshwar Kankhal, 77 Rameshwaram + weekly report
+- Slots: 75 7 Dec 19:00, 76 8 Dec 07:00, 77 8 Dec 13:00. Next free slot: 8 Dec 19:00. Pending: 66-77 (12).
+- Upload: YT token still invalid_grant (stats run #14). Not retried; 66-77 need the Studio browser route, first deadline 4 Dec 19:00 IST.
+- Lessons (20 Nov snapshot, nothing newer): (1) best video 1,277 views vs median 58.5, about 22x; (2) Hanuman seena 878 views / 38 likes = 4.3%, so ep 77 leads with Hanuman; (3) 10 days without fresh stats: no retention conclusions.
+- Dates for episodes: Vivah Panchami 14 Dec, Gita Jayanti 20 Dec 2026 (panchangbodh.com). Make them early enough for those slots (next free slot is already 8 Dec 19:00).
+- Engine: specs3.py added; mkparts.py has presets sum/sita/dak/lak2 and kinds yagya, goat, sand, tail, twoling. Fresh container: write /root/sd (assets + mk_tts.py importing scripts_new.STORIES2).
