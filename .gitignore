@@ -1,2 +1,3 @@
 engine/shadow/out/
 engine/shadow/node_modules/
+__pycache__/
