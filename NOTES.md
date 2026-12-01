@@ -166,3 +166,10 @@ engine/shadow/lib/anime.umd.min.js (MIT) embedded by build_story_gods.py when st
 - Lessons (20 Nov snapshot, nothing newer): (1) best video 1,277 views vs median 58.5, about 22x; (2) Hanuman seena 878 views / 38 likes = 4.3%, so ep 77 leads with Hanuman; (3) 10 days without fresh stats: no retention conclusions.
 - Dates for episodes: Vivah Panchami 14 Dec, Gita Jayanti 20 Dec 2026 (panchangbodh.com). Make them early enough for those slots (next free slot is already 8 Dec 19:00).
 - Engine: specs3.py added; mkparts.py has presets sum/sita/dak/lak2 and kinds yagya, goat, sand, tail, twoling. Fresh container: write /root/sd (assets + mk_tts.py importing scripts_new.STORIES2).
+
+## 1 Dec (07:23 IST run) — 78 Tara, 79 Bhimgoda, 80 Grishneshwar
+- Slots: 78 8 Dec 19:00, 79 9 Dec 07:00, 80 9 Dec 13:00. Next free slot: 9 Dec 19:00. Pending: 66-80 (15).
+- Upload: token still invalid (stats run #15 failed; upload.yml "success" only because nothing pending is due). Not retried. Studio browser route needed; 66 is due 4 Dec 19:00 IST.
+- Lessons: (1) own data 11 days stale; (2) 200+ view videos (n=8) 3.3% likes vs 2.8% under 200 (n=24): likes barely separate winners, wait for retention data; (3) 15 pending videos = 5 days of publishing at risk of piling up if the laptop session does not happen.
+- Fact: sources differ on 3 vs 4 Amrit Snan (20 Apr). Avoid stating a count in new videos.
+- Engine: specs4.py; mkparts.py presets tara/bali/sugr/bhimp/ghu/sude/boy, kinds kund and pond. Fresh container: /root/sd needs assets + mk_tts.py (from scripts_new.STORIES2); run test frames after `mkdir out`, CHROME=/opt/pw-browsers/chromium-*/chrome-linux64/chrome.

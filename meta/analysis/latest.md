@@ -1,17 +1,18 @@
-# Sanatan Dharm — Daily Analysis (2026-11-30)
+# Sanatan Dharm — Daily Analysis (2026-12-01)
 
 ## Own channel
-- stats.yml run #14 failed: invalid_grant "Token has been expired or revoked". stats.json is still the 20 Nov snapshot (7,997 views, 7 subs, 30 videos).
+- stats.yml run #15 failed again; stats.json is still the 20 Nov snapshot (7,997 views, 7 subs, 30 videos).
 - Windsor YouTube is linked to a different account; vidIQ has 0 credits (renews 12 Dec).
+- Old data: videos with 200+ views (n=8) have 3.3% likes, under 200 (n=24) 2.8%.
 
-## Competitor / trend (WebSearch, no view counts available)
-- Generic Shorts-hashtag guides dominate results; no usable Hindi bhakti ranking today.
-- Rameshwaram results (Aaj Tak, Zee, blogs) are about Ram establishing the lingam; our hook uses the Hanuman angle.
+## Competitor / trend (WebSearch)
+- No usable ranking or view counts for Hindi bhakti Shorts today.
+- Haridwar 2027 Amrit Snan count differs by source: Garhwal Post labels 3 (6 Mar, 8 Mar, 14 Apr), Webdunia says 4 (adds 20 Apr). Videos 61/67 say three. In future say "तीन या चार, ताज़ा घोषणा देखें" or skip the count.
 
 ## Made today
-75 Sumitra (Ankahe Patra #10), 76 Daksheshwar Kankhal (Kumbh #10), 77 Rameshwaram (Jyotirling #10).
-Sources: Valmiki Ayodhya Kanda sarga 40 (verse 9, general knowledge; search confirmed the sarga). Daksh yagya and the Rameshwaram two-lingam story are told as Purana/lokkatha.
+78 Tara (Ankahe Patra #11), 79 Bhimgoda Kund (Kumbh #11), 80 Grishneshwar (Jyotirling #11).
+Sources: Valmiki Kishkindha sarga 15; Bhimgoda lokkatha (hindu-blog, incredibleindia listing); Ghushma story, Shiva Purana Koti Rudra Samhita.
 
 ## Next
-Kumbh #11, Jyotirling #11 Grishneshwar (then #12 Mahakaleshwar), Ankahe Patra #11.
-Vivah Panchami Mon 14 Dec, Gita Jayanti Sun 20 Dec (panchangbodh.com).
+Kumbh #12 (Maya Devi / Sapt Sarovar), Jyotirling #12 Mahakaleshwar (new angle, #43 exists), Ankahe Patra #12 (Nishadraj Guh / Ahilya).
+Vivah Panchami 14 Dec, Gita Jayanti 20 Dec.
