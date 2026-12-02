@@ -173,3 +173,9 @@ engine/shadow/lib/anime.umd.min.js (MIT) embedded by build_story_gods.py when st
 - Lessons: (1) own data 11 days stale; (2) 200+ view videos (n=8) 3.3% likes vs 2.8% under 200 (n=24): likes barely separate winners, wait for retention data; (3) 15 pending videos = 5 days of publishing at risk of piling up if the laptop session does not happen.
 - Fact: sources differ on 3 vs 4 Amrit Snan (20 Apr). Avoid stating a count in new videos.
 - Engine: specs4.py; mkparts.py presets tara/bali/sugr/bhimp/ghu/sude/boy, kinds kund and pond. Fresh container: /root/sd needs assets + mk_tts.py (from scripts_new.STORIES2); run test frames after `mkdir out`, CHROME=/opt/pw-browsers/chromium-*/chrome-linux64/chrome.
+
+## 2 Dec (07:23 IST run) — 81 Kevat, 82 Mayapuri, 83 Mahakal (Shrikar)
+- Slots: 81 9 Dec 19:00, 82 10 Dec 07:00, 83 10 Dec 13:00 (pending). Next free slot: 10 Dec 19:00. Pending: 66-83 (18). 66 due 4 Dec 19:00 IST.
+- Upload: not retried; YT token still invalid_grant (last known). 66-83 need the Studio browser route in the laptop chat session before 4 Dec 19:00.
+- Lessons: (1) own data 12 days stale (7,997 views, 7 subs); (2) Hindi Ramayan Shorts use shock/secret hooks ("होश उड़ जाएंगे", "Secret of..."), Kevat prasang results are long-form so a Short has little competition; (3) 18 videos queued = 6 days; Vivah Panchami (14 Dec) video must be made in the 5-6 Dec runs to hit the right slot.
+- Engine: specs5.py, preset kev in mkparts.py. Fresh container: pip install kokoro-onnx soundfile numpy; curl kokoro-v1.0.onnx + voices-v1.0.bin from github thewh1teagle/kokoro-onnx releases model-files-v1.0 into /root/sd/assets; /root/sd/mk_tts.py (reads scripts_new.STORIES2, writes /root/sd/tts and engine/shadow/data); npm i + mkdir out; run1.sh in background (3 parallel render ~8 min, tool call limit 2 min so use sleep polling).
