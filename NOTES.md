@@ -192,3 +192,8 @@ engine/shadow/lib/anime.umd.min.js (MIT) embedded by build_story_gods.py when st
 - All later items shifted +1 day: 62 Kashi 4 Dec 13:00, 63 Angad 4 Dec 19:00, 64 Kumbh tips 5 Dec 07:00, 65 Trimbak 5 Dec 13:00 (changed in Studio); pending 66+ publish_at +1 day in queue (66 Vibhishan now 5 Dec 19:00). 4 Dec 07:00 slot is empty.
 - Studio date/time tip: type date in the picker textbox (triple-click ref, type, Enter); set time with JS execCommand insertText on #time-of-day-container input (typing via clicks did not stick). A "We're still checking your content" dialog appears after Schedule: click Got it.
 - YT_REFRESH_TOKEN still invalid_grant (upload.yml failed 3 Dec 07:14 UTC).
+
+## 3 Dec evening — Clip Library in JioCloud
+- Aditya: keep good clips (drone, aarti, ghats, diyas…) in JioCloud folder, not loose in Downloads. Library: C:\Users\adity\JC-Aditya P-7c5e\Clip_Library\{Drone_Aerial,Aarti,Ghats_River,Diyas_Night,Temples_Bells,Mountains,Sadhus_People} + index.json (uses count; max 2 uses per clip). Clips normalised 1080x1920 30fps, no audio, <=20 s, <=25 MB (so device_commit stagedPath works). 19 clips at setup; 11 retired clips (already used twice) kept out.
+- New Pexels downloads: browser pane only lets ~1-2 programmatic downloads through now; a button clicked via computer tool works better. After use, transcode good ones into the library and bump uses in index.json.
+- FreeLLMAPI desktop app on laptop (local OpenAI-style router: Gemini chat 96M tok/mo, Gemini/Kokoro/Riva TTS, FLUX/Pollinations images, CogVideoX 5/day). Only reachable on the laptop; candidate for free Hindi TTS instead of ElevenLabs.
