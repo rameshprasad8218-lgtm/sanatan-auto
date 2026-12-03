@@ -186,3 +186,9 @@ engine/shadow/lib/anime.umd.min.js (MIT) embedded by build_story_gods.py when st
 - Lessons (20 Nov snapshot only, own data 13 days stale, vidIQ 0 credits, Windsor = other channel): (1) top 5 videos = 66% of views, so keep testing varied topics; (2) all 12 jyotirlingas done, Jyotirling series now uses concept episodes (#13 jyotir origin; next: Arudra, Kedarnath-Pandav, Somnath rebuilding, Shivratri); (3) web search for competitor view counts returns no numbers, only hook patterns (shock/secret/question).
 - Engine: specs6.py + preset ahi. Fresh container: pip install kokoro-onnx soundfile numpy; download model files to /root/sd/assets; /root/sd/mk_tts.py (reads painted/scripts_new.STORIES2, 'show' map for captions, writes /root/sd/tts and shadow/data/<n>.json); npm i; mkdir out; run mkparts.py/gen.py/build_story_gods.py then run1.sh with CHROME set, 3 in parallel ~9 min.
 - Festival: Vivah Panchami 14 Dec, Gita Jayanti 20 Dec: reslot or make for those days in 5-8 Dec runs.
+
+## 3 Dec (Claude, chat) — real-footage Shorts + queue shift
+- Aditya asked for 3 real-footage Shorts (Pexels clips + ElevenLabs Pavan voice, watermark HINDUTVA SANATAN DHARM KATHA): 87 Bahiyan, 88 Kalpvas, 89 Har Ki Pauri. Uploaded via Studio browser route (raw.githubusercontent fetch + DataTransfer), scheduled 3 Dec 14:00/17:00/20:00 IST.
+- All later items shifted +1 day: 62 Kashi 4 Dec 13:00, 63 Angad 4 Dec 19:00, 64 Kumbh tips 5 Dec 07:00, 65 Trimbak 5 Dec 13:00 (changed in Studio); pending 66+ publish_at +1 day in queue (66 Vibhishan now 5 Dec 19:00). 4 Dec 07:00 slot is empty.
+- Studio date/time tip: type date in the picker textbox (triple-click ref, type, Enter); set time with JS execCommand insertText on #time-of-day-container input (typing via clicks did not stick). A "We're still checking your content" dialog appears after Schedule: click Got it.
+- YT_REFRESH_TOKEN still invalid_grant (upload.yml failed 3 Dec 07:14 UTC).
