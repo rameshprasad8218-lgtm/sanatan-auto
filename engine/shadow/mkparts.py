@@ -33,7 +33,8 @@ KIT=r'''
   const SUDE = { skin: '#cf9468', cloth: '#3a4a5a', cloth2: '#6a5a7a', cloth3: 'rgba(0,0,0,0.2)', head: { hair: 'bun', hc: '#2a2022', earring: true, brow: 0.26, smile: 0 } };
   const BOY = { skin: '#e0a878', cloth: '#f4cd4c', cloth2: '#c8452a', cloth3: 'rgba(0,0,0,0.12)', head: { hair: 'bun', hc: '#14101a', tilak: true, smile: 0.7 } };
   const KEV = { skin: '#a8704a', cloth: '#4a7a8a', cloth2: '#e8dcc0', cloth3: 'rgba(0,0,0,0.18)', head: { hair: 'jata', hc: '#1a1210', tilak: true, smile: 0.5, post: (c, r) => zbeard(c, r, '#3a2a20') } };
-  const CH = { kev: KEV, tara: TARA, bali: BALI, sugr: SUGR, bhimp: BHIMP, ghu: GHU, sude: SUDE, boy: BOY, lak2: Object.assign({}, LAK, { head: Object.assign({}, LAK.head, { crown: true }) }), sum: SUM, sita: SITA, dak: DAK, ravm: RAVM, man: MAN, sup: SUP, jam: JAM, gwl: GWL, vib: VIB, bhm: BHM, rav10: RAVF, ind: IND, ram: RAM, lak: LAK, han: HAN, shv: SHV, vai: VAI, sadhu: SADHU, naga: NAGA, devi: DEVI, urm: URM, kar: KAR, kum: KUM, tri: TRI, vis: VIS, brh: BRH };
+  const AHI = { skin: '#e2a878', cloth: '#b8b0a0', cloth2: '#8a8a9a', cloth3: 'rgba(255,255,255,0.2)', head: { hair: 'bun', hc: '#1d1411', earring: true, tilak: true, smile: 0.2 } };
+  const CH = { ahi: AHI, kev: KEV, tara: TARA, bali: BALI, sugr: SUGR, bhimp: BHIMP, ghu: GHU, sude: SUDE, boy: BOY, lak2: Object.assign({}, LAK, { head: Object.assign({}, LAK.head, { crown: true }) }), sum: SUM, sita: SITA, dak: DAK, ravm: RAVM, man: MAN, sup: SUP, jam: JAM, gwl: GWL, vib: VIB, bhm: BHM, rav10: RAVF, ind: IND, ram: RAM, lak: LAK, han: HAN, shv: SHV, vai: VAI, sadhu: SADHU, naga: NAGA, devi: DEVI, urm: URM, kar: KAR, kum: KUM, tri: TRI, vis: VIS, brh: BRH };
   function chFace(c, t, who, x, y, r, emo) { const p = CH[who]; zface(c, x, y, r, Object.assign({}, p.head, { skin: p.skin }, emo || {}, { blink: (emo && emo.blink != null) ? emo.blink : zblink(t, 0.5) })); }
   function bgK(c, t, k, sy) { const p = PAL[k] || PAL.night; zsky(c, t, p[0], p[1], 540, sy == null ? -700 : sy, 'rgba(255,220,150,0.5)'); if (k === 'night' || k === 'purple' || k === 'snow') zstars(c, t, 40); }
   function treesK(c, t, y, col, n, sc) { c.fillStyle = col; for (let i = 0; i < n; i++) { const x = i * (1180 / n) - 50 + Math.sin(t * 0.8 + i) * 4, h = (160 + (i * 53 % 90)) * sc; c.beginPath(); c.moveTo(x - 60 * sc, y); c.lineTo(x, y - h); c.lineTo(x + 60 * sc, y); c.closePath(); c.fill(); } }
@@ -115,6 +116,7 @@ if __name__=='__main__':
     from specs3 import SPECS as S3; SPECS.update(S3)
     from specs4 import SPECS as S4; SPECS.update(S4)
     from specs5 import SPECS as S5; SPECS.update(S5)
+    from specs6 import SPECS as S6; SPECS.update(S6)
     names=sys.argv[1:] or list(SPECS)
     for n in names:
         sp=SPECS[n]; gen(n,sp['scenes'],sp['hot'],sp['h1'],sp['h2'],sp['h3']); print('gen',n)
