@@ -117,6 +117,7 @@ if __name__=='__main__':
     from specs4 import SPECS as S4; SPECS.update(S4)
     from specs5 import SPECS as S5; SPECS.update(S5)
     from specs6 import SPECS as S6; SPECS.update(S6)
+    from specs7 import SPECS as S7; SPECS.update(S7)
     names=sys.argv[1:] or list(SPECS)
     for n in names:
         sp=SPECS[n]; gen(n,sp['scenes'],sp['hot'],sp['h1'],sp['h2'],sp['h3']); print('gen',n)

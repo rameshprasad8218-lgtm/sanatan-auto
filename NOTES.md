@@ -198,3 +198,9 @@ engine/shadow/lib/anime.umd.min.js (MIT) embedded by build_story_gods.py when st
 - New Pexels downloads: browser pane only lets ~1-2 programmatic downloads through now; a button clicked via computer tool works better. After use, transcode good ones into the library and bump uses in index.json.
 - FreeLLMAPI desktop app on laptop (local OpenAI-style router: Gemini chat 96M tok/mo, Gemini/Kokoro/Riva TTS, FLUX/Pollinations images, CogVideoX 5/day). Only reachable on the laptop; candidate for free Hindi TTS instead of ElevenLabs.
 - 3 Dec night: Kumbh Katha series started. Bhaag 1 = trailer 90 (Veo AI + real, 4 Dec 07:00, MvAYg1i6Ryc). Bhaag 2 = 91 "1760 Haridwar clash" (4 Dec 16:00, nP_KWAZ3Ssw), ends with cliffhanger for Bhaag 3: "pehla snan kis akhade ka?". Topics already covered (don't repeat): 4 sthan/amrit drops, Naga first snan, Har ki Pauri x2, snan dates, first-timer tips, bahiyan, kalpvas, 1760 clash. Format: text-led (no voice), "कुंभ कथा • भाग N" label, end card Subscribe.
+
+## 4 Dec (07:23 IST run) — 92 Maricha, 93 Kushavart, 94 Somnath rebuild
+- Slots: 92 12 Dec 19:00, 93 13 Dec 07:00, 94 13 Dec 13:00. Next free: 13 Dec 19:00. Pending 66-86 + 92-94 (24); first due 66 on 5 Dec 19:00 IST.
+- Upload: token invalid_grant (upload.yml failed 3 Dec); not retried. Needs Studio browser route in the laptop chat.
+- Lessons: (1) own data 14 days stale (7,997 views, 7 subs); (2) 24 pending = 8 days of video, bottleneck is publishing, not production; (3) Vivah Panchami is 14 Dec: next run (5 Dec) must make that video for 14 Dec 07:00.
+- Engine: specs7.py. Cloud checkout starts detached: `git checkout main && git merge --ff-only origin/main` first.

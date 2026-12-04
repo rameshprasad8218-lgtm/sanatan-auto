@@ -1,7 +1,7 @@
-# Daily Analysis (2026-12-03)
+# Daily Analysis (2026-12-04)
 ## Own channel
-Stats trigger appended; stats.json still 20 Nov snapshot (7,997 views, 7 subs). vidIQ 0 credits, Windsor linked to another channel: no fresh data.
+Stats trigger appended; last real snapshot is 20 Nov (7,997 views, 7 subs) because the YouTube token is invalid. No fresh data.
 ## Competitor / trend
-Searches return no view counts; hook patterns remain shock/secret/question. Episodic series format is the 2026 recommendation for retention.
+Searches returned no view counts. Vivah Panchami = 14 Dec 2026; Arudra Darshan = 24 Dec (sources agree on date).
 ## Made today
-84 Ahilya (Ankahe Patra #13), 85 Sapt Sarovar (Kumbh #13), 86 Jyotirling origin (#13). Sources: Valmiki Ramayan Bal Kand; Incredible India Sapt Rishi Ashram page (lokkatha); Shiva Purana Vidyeshwar Samhita.
+92 Maricha (Valmiki Aranya Kand), 93 Kushavart ghat (lokkatha), 94 Somnath rebuilding (1947 resolve, 11 May 1951).
