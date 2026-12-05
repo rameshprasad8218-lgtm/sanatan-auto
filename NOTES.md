@@ -211,3 +211,8 @@ engine/shadow/lib/anime.umd.min.js (MIT) embedded by build_story_gods.py when st
 - Lessons: (1) own data 15 days stale (7,997 views, 7 subs); (2) 27 pending = 9 days of video, publishing is the bottleneck; (3) vidIQ credits 0 until 12 Dec, so no competitor numbers.
 - Gita Jayanti 20 Dec: make its video by about 8-10 Dec and slot it on 20 Dec 07:00.
 - Engine: specs8.py.
+
+## 5 Dec 2026 (evening)
+- Videos 66-97 (27) scheduled in Studio, 6 Dec 07:00 to 14 Dec 19:00 (3/day, 07/13/19 IST). Next free slot: 15 Dec 07:00.
+- Studio route (Browser pane, JS): fetch mp4 from raw.githubusercontent, DataTransfer into input[type=file]. Time: click time input, then click the matching tp-yt-paper-item (typing does not commit). Date: click span.calendar-day (skip disabled/invisible). JS call cap 45s: run loop in background, poll window.LOG.
+- Queue order was 96 before 95 (slots follow queue order).
