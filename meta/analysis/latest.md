@@ -1,7 +1,7 @@
-# Daily Analysis (2026-12-04)
+# Daily Analysis (2026-12-05)
 ## Own channel
-Stats trigger appended; last real snapshot is 20 Nov (7,997 views, 7 subs) because the YouTube token is invalid. No fresh data.
+No fresh data: last snapshot 20 Nov (7,997 views, 7 subs); YouTube token invalid. vidIQ 0 credits (resets 12 Dec).
 ## Competitor / trend
-Searches returned no view counts. Vivah Panchami = 14 Dec 2026; Arudra Darshan = 24 Dec (sources agree on date).
+Searches returned no view counts. Vivah Panchami 2026 = 14 Dec.
 ## Made today
-92 Maricha (Valmiki Aranya Kand), 93 Kushavart ghat (lokkatha), 94 Somnath rebuilding (1947 resolve, 11 May 1951).
+95 Mandvi-Shrutakirti (Vivah Panchami, 14 Dec 07:00), 96 Kumbh yog (13 Dec 19:00), 97 Kashi Vishwanath rebuild (14 Dec 13:00).

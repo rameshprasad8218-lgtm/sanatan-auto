@@ -204,3 +204,10 @@ engine/shadow/lib/anime.umd.min.js (MIT) embedded by build_story_gods.py when st
 - Upload: token invalid_grant (upload.yml failed 3 Dec); not retried. Needs Studio browser route in the laptop chat.
 - Lessons: (1) own data 14 days stale (7,997 views, 7 subs); (2) 24 pending = 8 days of video, bottleneck is publishing, not production; (3) Vivah Panchami is 14 Dec: next run (5 Dec) must make that video for 14 Dec 07:00.
 - Engine: specs7.py. Cloud checkout starts detached: `git checkout main && git merge --ff-only origin/main` first.
+
+## 5 Dec (07:23 IST run) — 95 Mandvi (Vivah Panchami), 96 Kumbh yog, 97 Kashi rebuild
+- Slots: 96 13 Dec 19:00, 95 14 Dec 07:00, 97 14 Dec 13:00. Next free: 14 Dec 19:00.
+- Upload: upload.yml still failing (5 Dec 00:23 UTC), not retried. URGENT: 66 due 5 Dec 19:00 IST; 66-86 + 92-97 need the Studio browser route.
+- Lessons: (1) own data 15 days stale (7,997 views, 7 subs); (2) 27 pending = 9 days of video, publishing is the bottleneck; (3) vidIQ credits 0 until 12 Dec, so no competitor numbers.
+- Gita Jayanti 20 Dec: make its video by about 8-10 Dec and slot it on 20 Dec 07:00.
+- Engine: specs8.py.
