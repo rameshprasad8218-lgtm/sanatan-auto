@@ -1,7 +1,7 @@
-# Daily Analysis (2026-12-05)
+# Daily Analysis (2026-12-06)
 ## Own channel
-No fresh data: last snapshot 20 Nov (7,997 views, 7 subs); YouTube token invalid. vidIQ 0 credits (resets 12 Dec).
+No fresh data: last snapshot 20 Nov (7,997 views, 7 subs). YouTube token invalid (last known 5 Dec). vidIQ 0 credits (resets 12 Dec). Windsor account is not this channel (per earlier runs).
 ## Competitor / trend
-Searches returned no view counts. Vivah Panchami 2026 = 14 Dec.
+Web searches returned generic Shorts advice and no competitor view counts.
 ## Made today
-95 Mandvi-Shrutakirti (Vivah Panchami, 14 Dec 07:00), 96 Kumbh yog (13 Dec 19:00), 97 Kashi Vishwanath rebuild (14 Dec 13:00).
+98 Sulochana (lokkatha), 99 Chandi Devi (Kumbh), 100 Kedarnath Bhim Shila; 15 Dec 07/13/19 IST. Either/or questions in pinned comments.

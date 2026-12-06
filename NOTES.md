@@ -216,3 +216,10 @@ engine/shadow/lib/anime.umd.min.js (MIT) embedded by build_story_gods.py when st
 - Videos 66-97 (27) scheduled in Studio, 6 Dec 07:00 to 14 Dec 19:00 (3/day, 07/13/19 IST). Next free slot: 15 Dec 07:00.
 - Studio route (Browser pane, JS): fetch mp4 from raw.githubusercontent, DataTransfer into input[type=file]. Time: click time input, then click the matching tp-yt-paper-item (typing does not commit). Date: click span.calendar-day (skip disabled/invisible). JS call cap 45s: run loop in background, poll window.LOG.
 - Queue order was 96 before 95 (slots follow queue order).
+
+## 6 Dec (07:23 IST run) — 98 Sulochana, 99 Chandi Devi, 100 Kedarnath Bhim Shila
+- Slots: 98 15 Dec 07:00, 99 15 Dec 13:00, 100 15 Dec 19:00 (pending). Next free: 16 Dec 07:00. Need the laptop Studio route before 15 Dec.
+- Upload: new items not due within 48 h; token not retried (invalid_grant last known 5 Dec).
+- Lessons: (1) own data 16 days stale (last snapshot 20 Nov: 7,997 views, 7 subs); (2) 27 videos scheduled 6-14 Dec = 9 days of buffer, so get fresh Studio stats for them in the laptop chat; (3) vidIQ 0 credits until 12 Dec and web search gave no competitor view counts.
+- Gita Jayanti 20 Dec: make its video in the 7-8 Dec runs and put it at 20 Dec 07:00.
+- Engine: specs9.py, presets sul/megh, kind bhim; hill scenes now shifted down so hook text clears the flag.
