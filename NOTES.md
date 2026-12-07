@@ -223,3 +223,9 @@ engine/shadow/lib/anime.umd.min.js (MIT) embedded by build_story_gods.py when st
 - Lessons: (1) own data 16 days stale (last snapshot 20 Nov: 7,997 views, 7 subs); (2) 27 videos scheduled 6-14 Dec = 9 days of buffer, so get fresh Studio stats for them in the laptop chat; (3) vidIQ 0 credits until 12 Dec and web search gave no competitor view counts.
 - Gita Jayanti 20 Dec: make its video in the 7-8 Dec runs and put it at 20 Dec 07:00.
 - Engine: specs9.py, presets sul/megh, kind bhim; hill scenes now shifted down so hook text clears the flag.
+
+## 7 Dec (07:23 IST run) — 101 Kaikeyi, 102 Gangadwar, 103 Omkareshwar chaupad
+- Slots: 101 16 Dec 07:00, 102 16 Dec 13:00, 103 16 Dec 19:00 (pending). Next free: 17 Dec 07:00. Gita Jayanti (20 Dec, confirmed) video: make in 8-9 Dec run, slot 20 Dec 07:00.
+- Upload: not retried; token invalid_grant (last known). 98-103 need the laptop Studio route (98 due 15 Dec 07:00).
+- Lessons: (1) own data 17 days stale (7,997 views, 7 subs); (2) Kumbh web results are news only, no Shorts numbers; (3) 6 items pending (98-103), 9 days of buffer incl. scheduled ones.
+- Engine: specs10.py, preset kai. Fresh container: /root/sd/mk_tts.py now saved in engine/painted/mk_tts_new.py.

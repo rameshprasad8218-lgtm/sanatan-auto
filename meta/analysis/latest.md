@@ -1,7 +1,7 @@
-# Daily Analysis (2026-12-06)
+# Daily Analysis (2026-12-07)
 ## Own channel
-No fresh data: last snapshot 20 Nov (7,997 views, 7 subs). YouTube token invalid (last known 5 Dec). vidIQ 0 credits (resets 12 Dec). Windsor account is not this channel (per earlier runs).
+No fresh data: last snapshot 20 Nov (7,997 views, 7 subs). YouTube token invalid_grant; stats.trigger appended but cannot succeed until token is fixed. vidIQ 0 credits (resets 12 Dec). Windsor = other channel.
 ## Competitor / trend
-Web searches returned generic Shorts advice and no competitor view counts.
+Searches (Kumbh 2027 Shorts) returned only news (Dhami Ganga pujan, ghat entry row), no Shorts view counts. Gita Jayanti 20 Dec 2026 confirmed (hindutone, drikpanchang).
 ## Made today
-98 Sulochana (lokkatha), 99 Chandi Devi (Kumbh), 100 Kedarnath Bhim Shila; 15 Dec 07/13/19 IST. Either/or questions in pinned comments.
+101 Kaikeyi (lokkatha), 102 Gangadwar (Kumbh), 103 Omkareshwar chaupad; 16 Dec 07/13/19 IST. Next free: 17 Dec 07:00.
