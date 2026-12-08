@@ -229,3 +229,9 @@ engine/shadow/lib/anime.umd.min.js (MIT) embedded by build_story_gods.py when st
 - Upload: not retried; token invalid_grant (last known). 98-103 need the laptop Studio route (98 due 15 Dec 07:00).
 - Lessons: (1) own data 17 days stale (7,997 views, 7 subs); (2) Kumbh web results are news only, no Shorts numbers; (3) 6 items pending (98-103), 9 days of buffer incl. scheduled ones.
 - Engine: specs10.py, preset kai. Fresh container: /root/sd/mk_tts.py now saved in engine/painted/mk_tts_new.py.
+
+## 8 Dec (07:23 IST run) — 104 Bharat, 105 Naga bhasma, 106 Kedarnath shitkal, 107 Gita Jayanti
+- Slots: 104 17 Dec 07:00, 105 17 Dec 13:00, 106 17 Dec 19:00, 107 Gita Jayanti 20 Dec 07:00 (festival, fixed). NEXT FREE: 18 Dec 07:00 (fill 18 Dec 07/13/19, 19 Dec 07/13/19, then 20 Dec 13:00): do NOT just take "after last publish_at".
+- Upload: not retried; stats workflow failed 7 Dec (token invalid_grant). 98-107 need the laptop Studio route (98 due 15 Dec 07:00).
+- Lessons: (1) own data 18 days stale (7,997 views, 7 subs), vidIQ 0 credits until 12 Dec; (2) 10 items pending (98-107) = 3+ days of buffer after 14 Dec, plus 6-14 Dec already scheduled; (3) Kedarnath kapat closed 11 Nov 2026 and winter-darshan news is live, so time-linked Jyotirling topics are available (next: Badri/Kedar winter, Shivratri 2027 build-up).
+- Engine: specs11.py; Gita uses vis=Krishna, kar=Arjun, sup=Sanjay, dak=Dhritarashtra (blink). h3 can be any label (e.g. "गीता जयंती स्पेशल").

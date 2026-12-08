@@ -1,7 +1,9 @@
-# Daily Analysis (2026-12-07)
+# Daily Analysis (2026-12-08)
 ## Own channel
-No fresh data: last snapshot 20 Nov (7,997 views, 7 subs). YouTube token invalid_grant; stats.trigger appended but cannot succeed until token is fixed. vidIQ 0 credits (resets 12 Dec). Windsor = other channel.
+No fresh data: last snapshot 20 Nov (7,997 views, 7 subs). stats workflow failed 7 Dec (YouTube token invalid_grant); stats.trigger appended again. vidIQ 0 credits (channel_stats refused, resets 12 Dec). Windsor = other channel.
 ## Competitor / trend
-Searches (Kumbh 2027 Shorts) returned only news (Dhami Ganga pujan, ghat entry row), no Shorts view counts. Gita Jayanti 20 Dec 2026 confirmed (hindutone, drikpanchang).
+- Kedarnath kapat closed 11 Nov 2026, utsav doli to Ukhimath Omkareshwar: winter-darshan news is active (Business Today 2 Dec, Outlook) -> timely Jyotirling #18.
+- Naga sadhu "bhasma / thand" explainers were the top Kumbh 2025 web stories (India TV, Asianet, Business Today "17 shringar"), so the topic has proven pull for Kumbh 2027.
+- Gita Jayanti searches return news/greetings, no Shorts view counts; date 20 Dec 2026 already confirmed.
 ## Made today
-101 Kaikeyi (lokkatha), 102 Gangadwar (Kumbh), 103 Omkareshwar chaupad; 16 Dec 07/13/19 IST. Next free: 17 Dec 07:00.
+104 Bharat (Ramayan #18), 105 Naga bhasma (Kumbh #18), 106 Kedarnath winter seat (Jyotirling #18): 17 Dec 07/13/19. 107 Gita Jayanti special: 20 Dec 07:00.
