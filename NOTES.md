@@ -235,3 +235,9 @@ engine/shadow/lib/anime.umd.min.js (MIT) embedded by build_story_gods.py when st
 - Upload: not retried; stats workflow failed 7 Dec (token invalid_grant). 98-107 need the laptop Studio route (98 due 15 Dec 07:00).
 - Lessons: (1) own data 18 days stale (7,997 views, 7 subs), vidIQ 0 credits until 12 Dec; (2) 10 items pending (98-107) = 3+ days of buffer after 14 Dec, plus 6-14 Dec already scheduled; (3) Kedarnath kapat closed 11 Nov 2026 and winter-darshan news is live, so time-linked Jyotirling topics are available (next: Badri/Kedar winter, Shivratri 2027 build-up).
 - Engine: specs11.py; Gita uses vis=Krishna, kar=Arjun, sup=Sanjay, dak=Dhritarashtra (blink). h3 can be any label (e.g. "गीता जयंती स्पेशल").
+
+## 9 Dec (07:23 IST run) — 108 Shatrughan, 109 Amrit snan, 110 Srisailam
+- Slots: 108 18 Dec 07:00, 109 18 Dec 13:00, 110 18 Dec 19:00 (pending). 107 Gita fixed 20 Dec 07:00. NEXT FREE: 19 Dec 07:00 (fill 19 Dec 07/13/19, then 20 Dec 13:00, 20 Dec 19:00).
+- Upload: not retried; stats.yml failed 8 Dec (invalid_grant). 98-110 need the laptop Studio route (98 due 15 Dec 07:00).
+- Lessons: (1) own data 19 days stale (7,997 views, 7 subs); vidIQ credits reset 12 Dec, use them for channel_stats then; (2) 13 items pending (98-110) = 4+ days after 14 Dec; (3) all 3 renders 32.8-34.8 s, well under 58 s, 7 lines each.
+- Engine: specs12.py, preset shat in mkparts.py.

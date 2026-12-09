@@ -37,7 +37,8 @@ KIT=r'''
   const SUL = { skin: '#e0a878', cloth: '#e9e2d2', cloth2: '#c63b4a', cloth3: 'rgba(0,0,0,0.14)', head: { hair: 'bun', hc: '#17100e', earring: true, tilak: true, smile: 0.2 } };
   const MEGH = { skin: '#7d5a52', cloth: '#2a2a5a', cloth2: '#e8b84a', cloth3: 'rgba(0,0,0,0.2)', head: { hair: 'bun', hc: '#111', crown: true, tilak: true, earring: true, brow: 0.26, smile: 0 } };
   const KAI = { skin: '#dba070', cloth: '#a02a4a', cloth2: '#f2c14a', cloth3: 'rgba(255,255,255,0.2)', head: { hair: 'bun', hc: '#17100e', crown: true, earring: true, tilak: true, smile: 0.2 } };
-  const CH = { kai: KAI, sul: SUL, megh: MEGH, ahi: AHI, kev: KEV, tara: TARA, bali: BALI, sugr: SUGR, bhimp: BHIMP, ghu: GHU, sude: SUDE, boy: BOY, lak2: Object.assign({}, LAK, { head: Object.assign({}, LAK.head, { crown: true }) }), sum: SUM, sita: SITA, dak: DAK, ravm: RAVM, man: MAN, sup: SUP, jam: JAM, gwl: GWL, vib: VIB, bhm: BHM, rav10: RAVF, ind: IND, ram: RAM, lak: LAK, han: HAN, shv: SHV, vai: VAI, sadhu: SADHU, naga: NAGA, devi: DEVI, urm: URM, kar: KAR, kum: KUM, tri: TRI, vis: VIS, brh: BRH };
+  const SHAT = { skin: '#d4996a', cloth: '#2a6a4a', cloth2: '#e8c45a', cloth3: 'rgba(255,255,255,0.2)', head: { hair: 'bun', hc: '#14101a', crown: true, tilak: true, earring: true, brow: 0.12, smile: 0.2 } };
+  const CH = { shat: SHAT, kai: KAI, sul: SUL, megh: MEGH, ahi: AHI, kev: KEV, tara: TARA, bali: BALI, sugr: SUGR, bhimp: BHIMP, ghu: GHU, sude: SUDE, boy: BOY, lak2: Object.assign({}, LAK, { head: Object.assign({}, LAK.head, { crown: true }) }), sum: SUM, sita: SITA, dak: DAK, ravm: RAVM, man: MAN, sup: SUP, jam: JAM, gwl: GWL, vib: VIB, bhm: BHM, rav10: RAVF, ind: IND, ram: RAM, lak: LAK, han: HAN, shv: SHV, vai: VAI, sadhu: SADHU, naga: NAGA, devi: DEVI, urm: URM, kar: KAR, kum: KUM, tri: TRI, vis: VIS, brh: BRH };
   function chFace(c, t, who, x, y, r, emo) { const p = CH[who]; zface(c, x, y, r, Object.assign({}, p.head, { skin: p.skin }, emo || {}, { blink: (emo && emo.blink != null) ? emo.blink : zblink(t, 0.5) })); }
   function bgK(c, t, k, sy) { const p = PAL[k] || PAL.night; zsky(c, t, p[0], p[1], 540, sy == null ? -700 : sy, 'rgba(255,220,150,0.5)'); if (k === 'night' || k === 'purple' || k === 'snow') zstars(c, t, 40); }
   function treesK(c, t, y, col, n, sc) { c.fillStyle = col; for (let i = 0; i < n; i++) { const x = i * (1180 / n) - 50 + Math.sin(t * 0.8 + i) * 4, h = (160 + (i * 53 % 90)) * sc; c.beginPath(); c.moveTo(x - 60 * sc, y); c.lineTo(x, y - h); c.lineTo(x + 60 * sc, y); c.closePath(); c.fill(); } }
@@ -133,6 +134,7 @@ if __name__=='__main__':
     from specs9 import SPECS as S9; SPECS.update(S9)
     from specs10 import SPECS as S10; SPECS.update(S10)
     from specs11 import SPECS as S11; SPECS.update(S11)
+    from specs12 import SPECS as S12; SPECS.update(S12)
     names=sys.argv[1:] or list(SPECS)
     for n in names:
         sp=SPECS[n]; gen(n,sp['scenes'],sp['hot'],sp['h1'],sp['h2'],sp['h3']); print('gen',n)

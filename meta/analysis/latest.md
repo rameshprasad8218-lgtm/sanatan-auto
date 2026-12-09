@@ -1,9 +1,9 @@
-# Daily Analysis (2026-12-08)
+# Daily Analysis (2026-12-09)
 ## Own channel
-No fresh data: last snapshot 20 Nov (7,997 views, 7 subs). stats workflow failed 7 Dec (YouTube token invalid_grant); stats.trigger appended again. vidIQ 0 credits (channel_stats refused, resets 12 Dec). Windsor = other channel.
+No fresh data: last snapshot 20 Nov (7,997 views, 7 subs), now 19 days stale. stats workflow failed 8 Dec (token invalid_grant); stats.trigger appended again. upload.yml runs show "success" (7-8 Dec) only because no pending item was due within 48 h. vidIQ credits reset 12 Dec. Windsor = other channel.
 ## Competitor / trend
-- Kedarnath kapat closed 11 Nov 2026, utsav doli to Ukhimath Omkareshwar: winter-darshan news is active (Business Today 2 Dec, Outlook) -> timely Jyotirling #18.
-- Naga sadhu "bhasma / thand" explainers were the top Kumbh 2025 web stories (India TV, Asianet, Business Today "17 shringar"), so the topic has proven pull for Kumbh 2027.
-- Gita Jayanti searches return news/greetings, no Shorts view counts; date 20 Dec 2026 already confirmed.
+- Haridwar Kumbh 2027 news (Akhara Parishad snan dates, CM Dhami reviews) stays active; headlines still say "Shahi Snan" while Prayagraj 2025 used "Amrit Snan" -> name-change explainer (Kumbh #19) answers a real confusion.
+- Srisailam = Mallikarjun jyotirling + Bhramaramba shaktipeeth in one complex; widely covered on temple sites, almost no Hindi Shorts angle on the "bhramar/6 legs" boon story.
+- Shatrughan/Mathura (Valmiki Uttar Kand) is a low-competition Ramayan topic vs Hanuman/Ravan-heavy feeds.
 ## Made today
-104 Bharat (Ramayan #18), 105 Naga bhasma (Kumbh #18), 106 Kedarnath winter seat (Jyotirling #18): 17 Dec 07/13/19. 107 Gita Jayanti special: 20 Dec 07:00.
+108 Shatrughan (Ramayan #19), 109 Amrit snan (Kumbh #19), 110 Srisailam (Jyotirling #19): 18 Dec 07/13/19.
