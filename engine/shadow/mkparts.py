@@ -38,7 +38,8 @@ KIT=r'''
   const MEGH = { skin: '#7d5a52', cloth: '#2a2a5a', cloth2: '#e8b84a', cloth3: 'rgba(0,0,0,0.2)', head: { hair: 'bun', hc: '#111', crown: true, tilak: true, earring: true, brow: 0.26, smile: 0 } };
   const KAI = { skin: '#dba070', cloth: '#a02a4a', cloth2: '#f2c14a', cloth3: 'rgba(255,255,255,0.2)', head: { hair: 'bun', hc: '#17100e', crown: true, earring: true, tilak: true, smile: 0.2 } };
   const SHAT = { skin: '#d4996a', cloth: '#2a6a4a', cloth2: '#e8c45a', cloth3: 'rgba(255,255,255,0.2)', head: { hair: 'bun', hc: '#14101a', crown: true, tilak: true, earring: true, brow: 0.12, smile: 0.2 } };
-  const CH = { shat: SHAT, kai: KAI, sul: SUL, megh: MEGH, ahi: AHI, kev: KEV, tara: TARA, bali: BALI, sugr: SUGR, bhimp: BHIMP, ghu: GHU, sude: SUDE, boy: BOY, lak2: Object.assign({}, LAK, { head: Object.assign({}, LAK.head, { crown: true }) }), sum: SUM, sita: SITA, dak: DAK, ravm: RAVM, man: MAN, sup: SUP, jam: JAM, gwl: GWL, vib: VIB, bhm: BHM, rav10: RAVF, ind: IND, ram: RAM, lak: LAK, han: HAN, shv: SHV, vai: VAI, sadhu: SADHU, naga: NAGA, devi: DEVI, urm: URM, kar: KAR, kum: KUM, tri: TRI, vis: VIS, brh: BRH };
+  const GUH = { skin: '#a9714a', cloth: '#6a4a24', cloth2: '#c8742a', cloth3: 'rgba(0,0,0,0.18)', head: { hair: 'bun', hc: '#14100c', tilak: true, earring: true, smile: 0.45, post: (c, r) => { zbeard(c, r, '#241a12'); c.strokeStyle = '#c8452a'; c.lineWidth = r * 0.16; c.beginPath(); c.moveTo(-r * 0.86, -r * 0.55); c.quadraticCurveTo(0, -r * 0.82, r * 0.86, -r * 0.55); c.stroke(); } } };
+  const CH = { guh: GUH, shat: SHAT, kai: KAI, sul: SUL, megh: MEGH, ahi: AHI, kev: KEV, tara: TARA, bali: BALI, sugr: SUGR, bhimp: BHIMP, ghu: GHU, sude: SUDE, boy: BOY, lak2: Object.assign({}, LAK, { head: Object.assign({}, LAK.head, { crown: true }) }), sum: SUM, sita: SITA, dak: DAK, ravm: RAVM, man: MAN, sup: SUP, jam: JAM, gwl: GWL, vib: VIB, bhm: BHM, rav10: RAVF, ind: IND, ram: RAM, lak: LAK, han: HAN, shv: SHV, vai: VAI, sadhu: SADHU, naga: NAGA, devi: DEVI, urm: URM, kar: KAR, kum: KUM, tri: TRI, vis: VIS, brh: BRH };
   function chFace(c, t, who, x, y, r, emo) { const p = CH[who]; zface(c, x, y, r, Object.assign({}, p.head, { skin: p.skin }, emo || {}, { blink: (emo && emo.blink != null) ? emo.blink : zblink(t, 0.5) })); }
   function bgK(c, t, k, sy) { const p = PAL[k] || PAL.night; zsky(c, t, p[0], p[1], 540, sy == null ? -700 : sy, 'rgba(255,220,150,0.5)'); if (k === 'night' || k === 'purple' || k === 'snow') zstars(c, t, 40); }
   function treesK(c, t, y, col, n, sc) { c.fillStyle = col; for (let i = 0; i < n; i++) { const x = i * (1180 / n) - 50 + Math.sin(t * 0.8 + i) * 4, h = (160 + (i * 53 % 90)) * sc; c.beginPath(); c.moveTo(x - 60 * sc, y); c.lineTo(x, y - h); c.lineTo(x + 60 * sc, y); c.closePath(); c.fill(); } }
@@ -94,6 +95,7 @@ KIT=r'''
     else if (k === 'rav') rav(c, 540, 1250, 240, 1);
     else if (k === 'sleep') { zbed(c, 540, 1500, 1.5); chFace(c, t, 'urm', 370, 1300, 150, { blink: 1, smile: 0.3 }); zzz(c, t, 600, 1250, '#cfd8ff'); }
     else if (k === 'bhim') bhim(c, t, u, s);
+    else if (k === 'wells') { const lit = Math.ceil(zs(0.05, 0.85, u) * 22); for (let j = 0; j < 22; j++) { const row = Math.floor(j / 4), nr = row === 5 ? 2 : 4, x = 540 + (j % 4 - (nr - 1) / 2) * 230, y = 580 + row * 158, on = j < lit; c.fillStyle = '#7a6048'; c.beginPath(); c.ellipse(x, y, 92, 62, 0, 0, 7); c.fill(); c.fillStyle = on ? '#3aa0d8' : '#241c18'; c.beginPath(); c.ellipse(x, y, 68, 42, 0, 0, 7); c.fill(); if (on) ztxt(c, String(j + 1), x, y + 20, 56, '#fff6d8', 1); } }
     else if (k === 'lingam') { zrays(c, 540, 1100, t, 14, 'rgba(255,225,150,0.14)', 1500); zshivling(c, 540, 1560, 1.5, 0.8 + 0.2 * Math.sin(t * 2)); }
     else if (k === 'trish') trish(c, 540, 1500, 1.5, true);
     else if (k === 'om') { ztxt(c, 'ॐ', 540, 1050, 520, '#ffd36a', 0.95); for (let q = 0; q < 3; q++) { c.strokeStyle = `rgba(255,220,140,${0.5 - q * 0.15})`; c.lineWidth = 6; c.beginPath(); c.arc(540, 880, 260 + ((t * 70 + q * 90) % 270), 0, 7); c.stroke(); } }
@@ -135,6 +137,7 @@ if __name__=='__main__':
     from specs10 import SPECS as S10; SPECS.update(S10)
     from specs11 import SPECS as S11; SPECS.update(S11)
     from specs12 import SPECS as S12; SPECS.update(S12)
+    from specs13 import SPECS as S13; SPECS.update(S13)
     names=sys.argv[1:] or list(SPECS)
     for n in names:
         sp=SPECS[n]; gen(n,sp['scenes'],sp['hot'],sp['h1'],sp['h2'],sp['h3']); print('gen',n)

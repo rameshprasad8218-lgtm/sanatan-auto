@@ -1,9 +1,8 @@
-# Daily Analysis (2026-12-09)
+# Daily Analysis (2026-12-10)
 ## Own channel
-No fresh data: last snapshot 20 Nov (7,997 views, 7 subs), now 19 days stale. stats workflow failed 8 Dec (token invalid_grant); stats.trigger appended again. upload.yml runs show "success" (7-8 Dec) only because no pending item was due within 48 h. vidIQ credits reset 12 Dec. Windsor = other channel.
+No fresh data: last snapshot 20 Nov (7,997 views, 7 subs), now 20 days stale. stats workflow failed 9 Dec; stats.trigger appended again. vidIQ 0 credits (reset 12 Dec). Windsor checked today: only another channel, not this one.
 ## Competitor / trend
-- Haridwar Kumbh 2027 news (Akhara Parishad snan dates, CM Dhami reviews) stays active; headlines still say "Shahi Snan" while Prayagraj 2025 used "Amrit Snan" -> name-change explainer (Kumbh #19) answers a real confusion.
-- Srisailam = Mallikarjun jyotirling + Bhramaramba shaktipeeth in one complex; widely covered on temple sites, almost no Hindi Shorts angle on the "bhramar/6 legs" boon story.
-- Shatrughan/Mathura (Valmiki Uttar Kand) is a low-competition Ramayan topic vs Hanuman/Ravan-heavy feeds.
+- Haridwar Kumbh 2027 searches return news (CM Dhami preparation, snan schedule), no Shorts view numbers. Search gives no competitor view counts.
+- Haridwar's smaller temples (Bilkeshwar) are covered mostly by travel sites -> story-angle Short for Kumbh visitors.
 ## Made today
-108 Shatrughan (Ramayan #19), 109 Amrit snan (Kumbh #19), 110 Srisailam (Jyotirling #19): 18 Dec 07/13/19.
+111 Nishadraj Guh (Ramayan #20, Valmiki Ayodhya Kand 50-51), 112 Bilkeshwar (Kumbh #20), 113 Rameshwaram 22 kund (Jyotirling #20): 19 Dec 07/13/19.

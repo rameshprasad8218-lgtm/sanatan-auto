@@ -241,3 +241,9 @@ engine/shadow/lib/anime.umd.min.js (MIT) embedded by build_story_gods.py when st
 - Upload: not retried; stats.yml failed 8 Dec (invalid_grant). 98-110 need the laptop Studio route (98 due 15 Dec 07:00).
 - Lessons: (1) own data 19 days stale (7,997 views, 7 subs); vidIQ credits reset 12 Dec, use them for channel_stats then; (2) 13 items pending (98-110) = 4+ days after 14 Dec; (3) all 3 renders 32.8-34.8 s, well under 58 s, 7 lines each.
 - Engine: specs12.py, preset shat in mkparts.py.
+
+## 10 Dec (07:23 IST run) — 111 Nishadraj Guh, 112 Bilkeshwar, 113 Rameshwaram 22 kund
+- Slots: 111 19 Dec 07:00, 112 19 Dec 13:00, 113 19 Dec 19:00 (pending). 107 Gita fixed 20 Dec 07:00. NEXT FREE: 20 Dec 13:00, 20 Dec 19:00, then 21 Dec 07:00.
+- Upload: not retried (token invalid_grant, stats.yml failed 9 Dec). 98-113 need the laptop Studio route; 98 is due 15 Dec 07:00.
+- Lessons: (1) own data 20 days stale (7,997 views, 7 subs); on/after 12 Dec use vidIQ credits (150) for channel_stats; (2) 16 items pending (98-113) = 5+ days after 14 Dec, publishing is the bottleneck; (3) today's renders 35.2-37.9 s, under 58 s but above the 30-35 s target: keep lines shorter (~85% of today's length).
+- Engine: specs13.py, preset guh and kind wells in mkparts.py.
