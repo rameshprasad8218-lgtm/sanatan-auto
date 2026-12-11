@@ -253,3 +253,6 @@ engine/shadow/lib/anime.umd.min.js (MIT) embedded by build_story_gods.py when st
 - Upload: not retried (token invalid_grant; stats.yml failed 10 Dec). 98-116 need the laptop Studio route; 98 is due 15 Dec 07:00.
 - Lessons: (1) own data 21 days stale (7,997 views, 7 subs); 12 Dec ke baad vidIQ 150 credits se channel_stats (5 credits) pehle lo; (2) 19 items pending = 6+ days of video after 14 Dec; (3) shorter lines worked: today 31.4-33.7 s vs 35.2-37.9 s yesterday.
 - Engine: specs14.py; preset lank, kinds gate and jahnu (mode in/out), cards take step= for faster reveal.
+
+## 11 Dec (chat) — analysis band
+- Aditya: "sabb analysis permanently close karo". No stats pulls, competitor/trend research, analysis files, lessons or weekly reports from now. Web search only to verify video facts/dates.
