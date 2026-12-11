@@ -247,3 +247,9 @@ engine/shadow/lib/anime.umd.min.js (MIT) embedded by build_story_gods.py when st
 - Upload: not retried (token invalid_grant, stats.yml failed 9 Dec). 98-113 need the laptop Studio route; 98 is due 15 Dec 07:00.
 - Lessons: (1) own data 20 days stale (7,997 views, 7 subs); on/after 12 Dec use vidIQ credits (150) for channel_stats; (2) 16 items pending (98-113) = 5+ days after 14 Dec, publishing is the bottleneck; (3) today's renders 35.2-37.9 s, under 58 s but above the 30-35 s target: keep lines shorter (~85% of today's length).
 - Engine: specs13.py, preset guh and kind wells in mkparts.py.
+
+## 11 Dec (07:23 IST run) — 114 Lankini, 115 Jahnavi, 116 12-Jyotirling shlok
+- Slots: 114 20 Dec 13:00, 115 20 Dec 19:00, 116 21 Dec 07:00 (pending). NEXT FREE: 21 Dec 13:00. Festival check for 23 Dec onward (verify Dattatreya/Annapurna Jayanti dates before making).
+- Upload: not retried (token invalid_grant; stats.yml failed 10 Dec). 98-116 need the laptop Studio route; 98 is due 15 Dec 07:00.
+- Lessons: (1) own data 21 days stale (7,997 views, 7 subs); 12 Dec ke baad vidIQ 150 credits se channel_stats (5 credits) pehle lo; (2) 19 items pending = 6+ days of video after 14 Dec; (3) shorter lines worked: today 31.4-33.7 s vs 35.2-37.9 s yesterday.
+- Engine: specs14.py; preset lank, kinds gate and jahnu (mode in/out), cards take step= for faster reveal.
